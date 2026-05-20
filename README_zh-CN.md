@@ -21,11 +21,11 @@
 - 📝 **文本 & 代码提示词** — LLM 系统提示词、编程助手、创意写作
 - 🔄 **跨模态工作流** — 多步骤提示词，组合图→视频、文→图→视频流水线
 
-> 🔗 **立即试用提示词：** [Omniprompt.video](https://omniprompt.video) — 在线提示词试验场，支持测试、混搭和分享 AI 提示词。
+> 🔗 **立即试用提示词：** [Omniprompts.net](https://omniprompts.net) — 在线提示词试验场，支持测试、混搭和分享 AI 提示词。
 
 如果觉得有用，欢迎点个 Star ⭐
 
-<a href='https://omniprompt.video'><img src='https://img.shields.io/badge/🚀 前往-Omniprompt.video-black' height="25"></a>
+<a href='https://omniprompts.net'><img src='https://img.shields.io/badge/🚀 前往-Omniprompts.net-black' height="25"></a>
 
 ## ❓ 什么是 Omniprompt？
 
@@ -69,9 +69,9 @@
 
 | 输出效果 |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
 
-**[🎬 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎬 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -85,9 +85,9 @@
 
 | 输出效果 |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
 
-**[🎬 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎬 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -101,9 +101,9 @@
 
 | 输出效果 |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-观看视频-ff6b6b" alt="观看视频"></a> |
 
-**[🎬 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎬 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -121,9 +121,9 @@
 
 | 输出效果 |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎨-查看图片-4ecdc4" alt="查看图片"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎨-查看图片-4ecdc4" alt="查看图片"></a> |
 
-**[🎨 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎨 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -137,9 +137,9 @@
 
 | 输出效果 |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎨-查看图片-4ecdc4" alt="查看图片"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎨-查看图片-4ecdc4" alt="查看图片"></a> |
 
-**[🎨 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎨 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -161,7 +161,7 @@
 歌词风格：纯器乐，无人声
 ```
 
-**[🎵 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[🎵 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -186,7 +186,7 @@
 保持简洁。建议更改时提供修复后的代码。
 ```
 
-**[📝 在 Omniprompt.video 上试用此提示词 →](https://omniprompt.video)**
+**[📝 在 Omniprompts.net 上试用此提示词 →](https://omniprompts.net)**
 
 ---
 
@@ -214,7 +214,7 @@
 
 **使用模型：** GPT-Image-2 → Seedance 2.0 → Suno | **类别：** 跨模态 / 电商
 
-**[🔄 在 Omniprompt.video 上试用此工作流 →](https://omniprompt.video)**
+**[🔄 在 Omniprompts.net 上试用此工作流 →](https://omniprompts.net)**
 
 ---
 
@@ -224,7 +224,7 @@
 
 ### 方式1：通过 GitHub Issue 提交（最简单）
 
-1. 前往 [提交提示词](https://github.com/lucaAce1024/omniprompt.video/issues/new?template=submit-prompt.yml)
+1. 前往 [提交提示词](https://github.com/lucaAce1024/omniprompts.net/issues/new?template=submit-prompt.yml)
 2. 填写提示词、类别和输出示例
 3. 我们会审核并添加！
 
@@ -257,21 +257,21 @@
 - 所有提示词创作者和 AI 艺术社区
 - [YouMind](https://youmind.com) 的 awesome-seedance-2-prompts 项目启发
 - [EvoLink AI](https://evolink.ai) 的 awesome-gpt-image-2-prompts 项目启发
-- [Omniprompt.video](https://omniprompt.video) — 让试用提示词变得简单的在线平台
+- [Omniprompts.net](https://omniprompts.net) — 让试用提示词变得简单的在线平台
 
 ---
 
 ## ⭐ Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=lucaAce1024/omniprompt.video&type=Date)](https://star-history.com/#lucaAce1024/omniprompt.video&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=lucaAce1024/omniprompts.net&type=Date)](https://star-history.com/#lucaAce1024/omniprompts.net&Date)
 
 ---
 
 <div align="center">
 
-**[🌐 Omniprompt.video](https://omniprompt.video)** ·
-**[📝 提交提示词](https://github.com/lucaAce1024/omniprompt.video/issues/new?template=submit-prompt.yml)** ·
-**[⭐ 给个 Star](https://github.com/lucaAce1024/omniprompt.video)**
+**[🌐 Omniprompts.net](https://omniprompts.net)** ·
+**[📝 提交提示词](https://github.com/lucaAce1024/omniprompts.net/issues/new?template=submit-prompt.yml)** ·
+**[⭐ 给个 Star](https://github.com/lucaAce1024/omniprompts.net)**
 
 <sub>用 ❤️ 由 Omniprompt 社区构建</sub>
 

@@ -34,5 +34,5 @@ Each prompt entry should include:
 | :---: |
 | [Image or link to video] |
 
-**Model:** [AI Model] | **Category:** [Category] | **[🔗 Try on Omniprompt.video →](https://omniprompt.video)**
+**Model:** [AI Model] | **Category:** [Category] | **[🔗 Try on Omniprompts.net →](https://omniprompts.net)**
 ```

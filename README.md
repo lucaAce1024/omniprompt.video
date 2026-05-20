@@ -21,11 +21,11 @@ Welcome to **Awesome Omniprompt** — a curated collection of high-quality AI pr
 - 📝 **Text & Code Prompts** — LLM system prompts, coding assistants, creative writing
 - 🔄 **Cross-Modal Workflows** — Multi-step prompts combining image→video, text→image→video pipelines
 
-> 🔗 **Try prompts instantly:** [Omniprompt.video](https://omniprompt.video) — an online prompt playground to test, remix, and share AI prompts.
+> 🔗 **Try prompts instantly:** [Omniprompts.net](https://omniprompts.net) — an online prompt playground to test, remix, and share AI prompts.
 
 If you find this useful, consider giving it a star. ⭐
 
-<a href='https://omniprompt.video'><img src='https://img.shields.io/badge/🚀 Try_it_on-Omniprompt.video-black' height="25"></a>
+<a href='https://omniprompts.net'><img src='https://img.shields.io/badge/🚀 Try_it_on-Omniprompts.net-black' height="25"></a>
 
 ## ❓ What is Omniprompt?
 
@@ -69,9 +69,9 @@ If you find this useful, consider giving it a star. ⭐
 
 | Output |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
 
-**[🎬 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎬 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -90,9 +90,9 @@ If you find this useful, consider giving it a star. ⭐
 
 | Output |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
 
-**[🎬 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎬 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -106,9 +106,9 @@ Ultra-realistic post-apocalyptic desert highway beneath an enormous dying red su
 
 | Output |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎬-Watch_Video-ff6b6b" alt="Watch Video"></a> |
 
-**[🎬 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎬 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -126,9 +126,9 @@ A hyper-realistic miniature diorama product advertisement featuring an oversized
 
 | Output |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎨-View_Image-4ecdc4" alt="View Image"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎨-View_Image-4ecdc4" alt="View Image"></a> |
 
-**[🎨 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎨 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -142,9 +142,9 @@ Hyper-realistic cyberpunk portrait, neon-lit rain-soaked city street at night, h
 
 | Output |
 | :---: |
-| <a href="https://omniprompt.video"><img src="https://img.shields.io/badge/🎨-View_Image-4ecdc4" alt="View Image"></a> |
+| <a href="https://omniprompts.net"><img src="https://img.shields.io/badge/🎨-View_Image-4ecdc4" alt="View Image"></a> |
 
-**[🎨 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎨 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -166,7 +166,7 @@ Vibe: Late night study session, rain on window, warm desk lamp, cozy room
 Lyrics style: Instrumental, no vocals
 ```
 
-**[🎵 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[🎵 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -191,7 +191,7 @@ Format: Use severity levels (🔴 Critical, 🟡 Warning, 🟢 Suggestion).
 Be concise. Provide fixed code when suggesting changes.
 ```
 
-**[📝 Try this prompt on Omniprompt.video →](https://omniprompt.video)**
+**[📝 Try this prompt on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -219,7 +219,7 @@ Prompt: "Luxury brand commercial music, 15 seconds, soft piano with strings, ele
 
 **Models:** GPT-Image-2 → Seedance 2.0 → Suno | **Category:** Cross-Modal / E-commerce
 
-**[🔄 Try this workflow on Omniprompt.video →](https://omniprompt.video)**
+**[🔄 Try this workflow on Omniprompts.net →](https://omniprompts.net)**
 
 ---
 
@@ -229,7 +229,7 @@ We welcome contributions! Here's how you can help:
 
 ### Option 1: Submit via GitHub Issue (Easiest)
 
-1. Go to [Submit a Prompt](https://github.com/lucaAce1024/omniprompt.video/issues/new?template=submit-prompt.yml)
+1. Go to [Submit a Prompt](https://github.com/lucaAce1024/omniprompts.net/issues/new?template=submit-prompt.yml)
 2. Fill in the form with your prompt, category, and output example
 3. We'll review and add it!
 
@@ -262,21 +262,21 @@ This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/
 - All prompt creators and the AI art community
 - [YouMind](https://youmind.com) for the awesome-seedance-2-prompts inspiration
 - [EvoLink AI](https://evolink.ai) for the awesome-gpt-image-2-prompts inspiration
-- [Omniprompt.video](https://omniprompt.video) — the prompt playground that makes trying prompts easy
+- [Omniprompts.net](https://omniprompts.net) — the prompt playground that makes trying prompts easy
 
 ---
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=lucaAce1024/omniprompt.video&type=Date)](https://star-history.com/#lucaAce1024/omniprompt.video&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=lucaAce1024/omniprompts.net&type=Date)](https://star-history.com/#lucaAce1024/omniprompts.net&Date)
 
 ---
 
 <div align="center">
 
-**[🌐 Omniprompt.video](https://omniprompt.video)** ·
-**[📝 Submit a Prompt](https://github.com/lucaAce1024/omniprompt.video/issues/new?template=submit-prompt.yml)** ·
-**[⭐ Star this repo](https://github.com/lucaAce1024/omniprompt.video)**
+**[🌐 Omniprompts.net](https://omniprompts.net)** ·
+**[📝 Submit a Prompt](https://github.com/lucaAce1024/omniprompts.net/issues/new?template=submit-prompt.yml)** ·
+**[⭐ Star this repo](https://github.com/lucaAce1024/omniprompts.net)**
 
 <sub>Built with ❤️ by the Omniprompt community</sub>
 
